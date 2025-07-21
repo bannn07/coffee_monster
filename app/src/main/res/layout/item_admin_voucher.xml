@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="4dp">
+
+    <LinearLayout
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content">
+
+        <TextView
+            android:id="@+id/tvVoucherCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="CODE2024"
+            android:textStyle="bold"
+            android:textColor="#795548"
+            android:textSize="18sp"/>
+
+        <TextView
+            android:id="@+id/tvVoucherDesc"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Giảm 20% cho đơn từ 100k"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvVoucherType"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Loại: %"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvVoucherValue"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Giá trị: 20%"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvVoucherExpiry"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="HSD: 31/12/2024"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvVoucherStatus"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Đang hoạt động"
+            android:textColor="#388E3C"
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvVoucherLimit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Đã dùng: 0/0"
+            android:layout_marginTop="4dp"/>
+
+        <LinearLayout
+            android:orientation="horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="end"
+            android:layout_marginTop="8dp">
+
+            <Button
+                android:id="@+id/btnToggleActiveVoucher"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Bật/Tắt"
+                android:backgroundTint="#FFA000"
+                android:textColor="#fff"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="4dp"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnEditVoucher"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Sửa"
+                android:backgroundTint="#1976D2"
+                android:textColor="#fff"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="4dp"
+                android:layout_marginEnd="8dp"/>
+
+            <Button
+                android:id="@+id/btnDeleteVoucher"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Xóa"
+                android:backgroundTint="#D32F2F"
+                android:textColor="#fff"
+                android:paddingHorizontal="16dp"
+                android:paddingVertical="4dp"/>
+        </LinearLayout>
+    </LinearLayout>
+</androidx.cardview.widget.CardView> 

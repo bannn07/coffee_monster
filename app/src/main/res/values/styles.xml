@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nếu không còn dùng AppTheme và Widget.Material3.Button.Filled thì xóa các style này đi. -->
+    <!-- Nếu cần style cho MaterialComponents, có thể thêm ở đây. -->
+</resources>

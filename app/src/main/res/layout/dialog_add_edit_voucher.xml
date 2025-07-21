@@ -1,0 +1,90 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <EditText
+            android:id="@+id/etVoucherCode"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:hint="Mã voucher (code)"
+            android:maxLength="10"/>
+        <Button
+            android:id="@+id/btnRandomVoucherCode"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Random"
+            android:layout_marginStart="8dp"/>
+    </LinearLayout>
+
+    <EditText
+        android:id="@+id/etVoucherDesc"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Mô tả"/>
+
+    <Spinner
+        android:id="@+id/spVoucherType"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="8dp"/>
+
+    <EditText
+        android:id="@+id/etVoucherValue"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Giá trị giảm (số % hoặc số tiền)"/>
+
+    <EditText
+        android:id="@+id/etVoucherMinOrder"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Đơn tối thiểu (VNĐ)"/>
+
+    <EditText
+        android:id="@+id/etVoucherMinOrders"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Số đơn hàng tối thiểu đã mua (nếu có)"/>
+
+    <EditText
+        android:id="@+id/etVoucherLimit"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Giới hạn số người dùng (0 = không giới hạn)"
+        android:inputType="number"/>
+
+    <EditText
+        android:id="@+id/etVoucherExpiry"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:hint="Ngày hết hạn (dd/MM/yyyy)"
+        android:focusable="false"
+        android:clickable="true"
+        android:layout_marginTop="8dp"/>
+
+    <LinearLayout
+        android:orientation="horizontal"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:layout_marginTop="8dp">
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Kích hoạt"/>
+        <Switch
+            android:id="@+id/swVoucherActive"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:layout_marginStart="16dp"/>
+    </LinearLayout>
+</LinearLayout> 

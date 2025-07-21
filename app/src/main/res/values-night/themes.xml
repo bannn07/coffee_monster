@@ -1,0 +1,6 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <style name="Base.Theme.CoffeeShop" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+    </style>
+    <style name="Theme.CoffeeShop" parent="Base.Theme.CoffeeShop" />
+</resources>

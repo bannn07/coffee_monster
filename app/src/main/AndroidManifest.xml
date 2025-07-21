@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    package="com.example.coffeeshop">
+
+    <!-- Quyền truy cập mạng, trạng thái mạng và vị trí -->
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+    <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
+    <uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE"/>
+    <uses-permission android:name="android.permission.READ_MEDIA_IMAGES"/>
+
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_logoapp"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_logoapp"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.CoffeeShop"
+        tools:targetApi="31">
+        <meta-data
+            android:name="com.google.android.geo.API_KEY"
+            android:value="AIzaSyBKsLnvdI8fl61BBYKLLzuKhYdoDLbxu2c" />
+        <!-- Chat -->
+<!--        <activity android:name=".ChatActivity" />-->
+<!--        &lt;!&ndash; Map &ndash;&gt;-->
+        <activity android:name=".MapActivity" />
+        <!-- Cart -->
+        <activity android:name=".CartActivity" />
+        <!-- Product details -->
+        <activity android:name=".ProductDetailsActivity" />
+        <!-- Product list -->
+        <activity android:name=".ProductListActivity" />
+        <!-- Sign‑up -->
+        <activity android:name=".SignUpActivity" />
+        <!-- Login -->
+        <activity android:name=".LoginActivity" />
+        <!-- Profile -->
+        <activity android:name=".ProfileActivity" />
+        <!-- Edit Profile -->
+        <activity android:name=".UpdateProfileActivity"/>
+        <activity android:name=".AdminDashboardActivity" />
+        <activity android:name=".AdminProductListActivity" />
+        <activity android:name=".AdminAddEditProductActivity" />
+        <activity android:name=".ShipperOrdersActivity" />
+        <activity android:name=".CustomerHomeActivity" />
+        <activity android:name=".AdminVoucherActivity" />
+        <!-- Launcher -->
+        <activity android:name=".SplashActivity"
+            android:label="Coffee Monster"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <activity android:name=".MainActivity"
+            android:label="Coffee Shop"
+            android:exported="true">
+            <!-- Đã bỏ intent-filter launcher ở đây -->
+        </activity>
+        <activity android:name=".OrderHistoryActivity" />
+
+    </application>
+</manifest>
